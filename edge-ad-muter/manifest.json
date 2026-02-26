@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Ad Auto-Muter for YouTube & JioHotstar",
+  "description": "Automatically mutes videos when ads are detected on YouTube or JioHotstar.",
+  "version": "1.0.0",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*",
+        "*://youtube.com/*",
+        "*://*.jiohotstar.com/*",
+        "*://jiohotstar.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
