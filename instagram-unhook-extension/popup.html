@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Unhook</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Instagram Unhook</h1>
+    </header>
+
+    <main>
+      <section class="controls" id="controls"></section>
+
+      <section class="field-group">
+        <label for="feedLimit">Limit Feed Length</label>
+        <select id="feedLimit">
+          <option value="10">10 posts</option>
+          <option value="20">20 posts</option>
+          <option value="30">30 posts</option>
+        </select>
+      </section>
+
+      <section class="field-group">
+        <label for="sessionMinutes">Session Timer (minutes)</label>
+        <input id="sessionMinutes" type="number" min="1" max="180" step="1" />
+      </section>
+    </main>
+
+    <template id="toggle-template">
+      <label class="toggle-row">
+        <span class="toggle-label"></span>
+        <span class="switch">
+          <input type="checkbox" />
+          <span class="slider"></span>
+        </span>
+      </label>
+    </template>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
